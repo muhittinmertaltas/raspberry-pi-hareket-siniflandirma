@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Generated datasets and raw sensor recordings
+veriler/
+veriler_yeni/
+veriler_son/
+hazir_veri/
+dataset/
+*.csv
+
+# Trained model artifacts (generate locally)
+*.pkl
+*.joblib
+
+# Logs, temporary and editor files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.pio/
+
+# Local machine configuration
+.env
